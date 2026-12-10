@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "restorehub": {
+      "type": "http",
+      "url": "https://mcp.restorehub.net/mcp",
+      "headers": { "Authorization": "Bearer ${RESTOREHUB_API_KEY}" }
+    }
+  }
+}
