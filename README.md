@@ -1,6 +1,6 @@
 # Restore Hub: AI agent quickstart
 
-[![CI](https://github.com/{{GH_ORG}}/restorehub-ai-agent-quickstart/actions/workflows/ci.yml/badge.svg)](https://github.com/{{GH_ORG}}/restorehub-ai-agent-quickstart/actions/workflows/ci.yml)
+[![CI](https://github.com/restorehub-dev/restorehub-ai-agent-quickstart/actions/workflows/ci.yml/badge.svg)](https://github.com/restorehub-dev/restorehub-ai-agent-quickstart/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Let an AI agent manage [Restore Hub](https://restorehub.net) safely, two ways:
