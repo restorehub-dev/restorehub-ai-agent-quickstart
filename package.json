@@ -4,5 +4,5 @@
   "type": "module",
   "engines": { "node": ">=22" },
   "scripts": { "start": "node --env-file-if-exists=.env src/agent.js", "test": "node --test" },
-  "dependencies": { "@anthropic-ai/sdk": "^1.19.0" }
+  "dependencies": { "@anthropic-ai/sdk": "^1.23.0" }
 }
